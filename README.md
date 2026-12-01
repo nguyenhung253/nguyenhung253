@@ -1,7 +1,7 @@
 <!-- Banner Terminal Typing SVG -->
 <p align="center">
   <a href="https://github.com/nguyenhung253">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Nguyen+Hung+%7C+System+Engineer;Nguyen+Hung+%7C+Network+Engineer" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Nguyen+Hung+%7C+System+Engineer" alt="Typing SVG" />
   </a>
 </p>
 
@@ -12,8 +12,8 @@
 
 ### Core Engineering Capabilities
 
-* **Enterprise Networking:** Multi-area OSPF, BGP, EIGRP, VLANs/802.1Q, LACP EtherChannel, Rapid-PVST+, HSRP redundancy, NAT/PAT, IPsec/GRE VPNs, stateful firewalling (OPNsense / Cisco ASA), and packet-level debugging.
 * **Linux & Windows Systems:** Enterprise RHEL-based administration (Rocky Linux / Fedora), storage & filesystem engineering (Btrfs/LVM), systemd hardening, Active Directory (AD DS), GPO baselines, DHCP Failover, and AGDLP access control.
+* **Enterprise Networking:** Multi-area OSPF, BGP, EIGRP, VLANs/802.1Q, LACP EtherChannel, Rapid-PVST+, HSRP redundancy, NAT/PAT, IPsec/GRE VPNs, stateful firewalling (OPNsense / Cisco ASA), and packet-level debugging.
 * **Cloud & Virtualization:** AWS core infrastructure, bare-metal/Type-1 hypervisors (**KVM/libvirt**, **QEMU**), network emulation (**GNS3**), and containerization (**Docker**).
 * **IaC, Automation & Observability:** Declarative provisioning (**Terraform**), configuration management (**Ansible**), **CI/CD** pipelines, proactive infrastructure monitoring & alerting (**Zabbix**), and systems tooling in **Golang** & **Bash**.
 
@@ -27,17 +27,17 @@
 
 | Domain | Core Technologies & Standards |
 | :--- | :--- |
-| **Networking** | Cisco IOS, OPNsense, OSPF, BGP, HSRP, LACP, VLANs, IPsec VPN, Wireshark |
 | **Operating Systems** | RHEL / Rocky Linux, Fedora, Windows Server (Core & GUI) |
+| **Networking & Security** | Cisco IOS, OPNsense, OSPF, BGP, HSRP, LACP, VLANs, IPsec VPN, Wireshark |
 | **Virtualization & Cloud** | AWS, KVM / libvirt, QEMU, GNS3, Docker |
 | **Monitoring, IaC & Tooling** | Zabbix, Terraform, Ansible, GitHub Actions / GitLab CI, Golang, Bash |
 
 ---
 
-### Certifications & Engineering Alignment
+### Engineering Knowledge Base
+* **Systems & Linux:** RHCSA · LPIC-1 · LPIC-2
 * **Networking:** CCNA
-* **Linux Administration:** RHCSA · LPIC-1 · LPIC-2
-* **Cloud & DevOps:** AWS · Terraform · Ansible
+* **Cloud & Automation:** AWS · Terraform · Ansible
 
 ---
 
